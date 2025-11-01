@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فروشگاه شیک‌پوش</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+
+  <div class="top-banner" role="region" aria-label="اعلان">
+    🌟 جشنواره زمستانی شیک‌پوش: تخفیف ویژه تا ۴۰٪ برای مدت محدود! 🌟
+  </div>
+
+
+  <header id="main-header" class="site-header" role="banner">
+    <div class="header-inner">
+
+      <button id="menu-toggle" class="menu-toggle" aria-label="باز کردن منو" aria-controls="main-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="logo">
+        <img src="images/logo-shikposh.png" alt="لوگو شیک‌پوش" onerror="this.style.display='none'">
+        <span>شیک‌پوش</span>
+      </div>
+
+      <div id="cart" class="cart" title="سبد خرید" role="button" aria-label="باز کردن سبد خرید">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        <span id="cart-count" class="cart-count">0</span>
+      </div>
+    </div>
+
+    <nav id="main-nav" class="main-nav" role="navigation" aria-label="ناوبری اصلی" aria-hidden="true">
+      <ul>
+        <li><a href="#hero">خانه</a></li>
+        <li><a href="#about">درباره ما</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#portfolio">نمونه‌کارها</a></li>
+        <li><a href="#pricing">قیمت‌ها</a></li>
+        <li><a href="#testimonials">نظرات</a></li>
+        <li><a href="#contact">تماس</a></li>
+      </ul>
+ <button id="menu-close" class="menu-close" aria-label="بستن منو" aria-hidden="true">&times;</button>
+      <div class="social-menu" aria-hidden="false">
+        <a href="https://instagram.com" target="_blank" aria-label="اینستاگرام"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://t.me" target="_blank" aria-label="تلگرام"><i class="fa-brands fa-telegram"></i></a>
+        <a href="https://wa.me/989121234567" target="_blank" aria-label="واتساپ"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <div id="cart-panel" class="cart-panel" aria-hidden="true">
+    <button id="cart-close" class="cart-close" aria-label="بستن سبد خرید">&times;</button>
+    <h3>سبد خرید شما</h3>
+    <div class="cart-items">
+      <p>سبد خرید شما خالی است.</p>
+    </div>
+    <button class="checkout-btn">تسویه حساب</button>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <section id="hero" class="hero" aria-label="بخش اصلی">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>با <span>شیک‌پوش</span>، خاص و لوکس بدرخش</h1>
+        <p>کالکشن‌های منتخب پوشاک مردانه و زنانه — طراحی شده برای لحظه‌های خاص شما.</p>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn primary">شروع خرید</a>
+          <a href="#portfolio" class="btn ghost">مشاهده نمونه‌ها</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section fade-in" aria-label="خدمات">
+      <h2>خدمات ما</h2>
+      <div class="services-container">
+        <article class="service-card" tabindex="0">
+          <img src="https://cdn-icons-png.flaticon.com/512/891/891462.png" alt="طراحی">
+          <div>
+            <h3>طراحی اختصاصی</h3>
+            <p>ترکیب هنر طراحی روز دنیا با سلیقه ایرانی، مناسب مجالس و روزمره.</p>
+          </div>
+        </article>
+
+        <article class="service-card" tabindex="0">
+          <img src="https://cdn-icons-png.flaticon.com/512/891/891463.png" alt="کیفیت">
+          <div>
+            <h3>کیفیت لوکس</h3>
+            <p>استفاده از پارچه‌های منتخب و کنترل کیفیت دقیق در هر مرحلهٔ تولید.</p>
+          </div>
+        </article>
+
+        <article class="service-card" tabindex="0">
+          <img src="https://cdn-icons-png.flaticon.com/512/891/891464.png" alt="ارسال">
+          <div>
+            <h3>ارسال سریع</h3>
+            <p>بسته‌بندی شیک و ارسال ایمن در کمترین زمان ممکن.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section fade-in" aria-label="نمونه‌کارها">
+      <h2>نمونه کارها</h2>
+      <div class="portfolio-scroll-wrap" aria-hidden="false">
+        <div class="portfolio-track" role="list">
+          <div class="portfolio-item" role="listitem">
+            <img src="images/spp.jfif" alt="کالکشن زمستانی">
+            <h4>کالکشن زمستانی</h4>
+          </div>
+          <div class="portfolio-item" role="listitem">
+            <img src="images/tshirt.jpg" alt="تی‌شرت‌های مدرن">
+            <h4>تی‌شرت‌های مدرن</h4>
+          </div>
+          <div class="portfolio-item" role="listitem">
+            <img src="images/style.jpg" alt="استایل رسمی">
+            <h4>استایل رسمی</h4>
+          </div>
+          <div class="portfolio-item" role="listitem">
+            <img src="images/style3.jpg" alt="کالکشن بهاری">
+            <h4>کالکشن بهاری</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section fade-in" aria-label="قیمت‌ها">
+      <h2>پلن قیمت‌ها</h2>
+      <div class="pricing-container">
+        <article class="pricing-card" tabindex="0">
+          <img src="images/t-shirt-plan.webp" alt="پلان اقتصادی">
+          <h3>پلان اقتصادی</h3>
+          <p class="price">459.000 تومان</p>
+          <p>تی‌شرت‌های باکیفیت برای استفادهٔ روزمره — طراحی ساده و خوش‌استایل.</p>
+          <button class="btn add-to-cart" data-name="پلان اقتصادی" data-price="459000" aria-label="افزودن پلان اقتصادی">🛒 افزودن به سبد</button>
+        </article>
+
+        <article class="pricing-card featured" tabindex="0">
+          <img src="images/cplan.webp" alt="پلان ویژه">
+          <div class="badge">⭐ محبوب‌ترین</div>
+          <h3>پلان ویژه</h3>
+          <p class="price">589.000 تومان</p>
+          <p>لباس‌هایی با طراحی برجسته و دوخت ظریف — مناسب مهمانی‌ها و مجالس.</p>
+          <button class="btn add-to-cart" data-name="پلان ویژه" data-price="589000" aria-label="افزودن پلان ویژه">🛒 افزودن به سبد</button>
+        </article>
+
+        <article class="pricing-card" tabindex="0">
+          <img src="images/cot-plan.jpg" alt="پلان پریمیوم">
+          <h3>پلان پریمیوم</h3>
+          <p class="price">999.000 تومان</p>
+          <p>استایل رسمی و کت‌های خاص — ترکیبی از راحتی و وقار برای محیط کار و مراسم.</p>
+          <button class="btn add-to-cart" data-name="پلان پریمیوم" data-price="999000" aria-label="افزودن پلان پریمیوم">🛒 افزودن به سبد</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section fade-in" aria-label="درباره">
+      <h2>درباره شیک‌پوش</h2>
+      <p>
+        فروشگاه <strong>شیک‌پوش</strong> با الهام از مسیرهای مد جهانی و روح هنر ایرانی تأسیس شد.
+        ما بر این باوریم که پوشاک فراتر از یک کالاست — آن وسیله‌ای است برای بیان هویت، اعتماد به نفس و سبک زندگی.
+      </p>
+    </section>
+
+    <section id="testimonials" class="section fade-in" aria-label="نظرات مشتریان">
+      <h2>نظرات مشتریان</h2>
+      <div class="testimonials-container">
+        <blockquote class="testimonial" tabindex="0">
+          <p>«شیک‌پوش تجربه‌ای فوق‌العاده بود؛ کیفیت بسیار بالا و بسته‌بندی شیک!»</p>
+          <footer>- نازنین، تهران</footer>
+        </blockquote>
+        <blockquote class="testimonial" tabindex="0">
+          <p>«طراحی سفارشی دقیق و عالی؛ کاملاً مطابق انتظارم بود.»</p>
+          <footer>- امیر، شیراز</footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer" role="contentinfo" aria-label="تماس با ما">
+    <h2>ارتباط با ما</h2>
+    <p class="contact-text">از طریق فرم زیر یا شبکه‌های اجتماعی با ما در ارتباط باشید</p>
+
+    <form id="contact-form">
+      <input type="text" placeholder="نام شما" required aria-label="نام شما">
+      <input type="email" placeholder="ایمیل شما" required aria-label="ایمیل شما">
+      <textarea placeholder="پیام شما" required aria-label="پیام شما"></textarea>
+      <button type="submit" class="send-btn">ارسال پیام</button>
+    </form>
+
+    <div class="footer-info">
+      <p>📞 تماس: ۰۹۱۲-۱۲۳-۴۵۶۷ | ✉️ info@shikpoosh.ir</p>
+    </div>
+
+    <div class="social-icons" aria-label="شبکه‌های اجتماعی">
+      <a href="https://instagram.com" target="_blank" title="اینستاگرام"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      <a href="https://t.me" target="_blank" title="تلگرام"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
+      <a href="https://wa.me/989121234567" target="_blank" title="واتساپ"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+    </div>
+
+    <p class="copyright">© ۲۰۲۵ فروشگاه شیک‌پوش - تمامی حقوق محفوظ است.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
